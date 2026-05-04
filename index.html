@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="author" content="Darrell Stevenson">
+    <meta name="description" content="Valorant Esports brackets">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SFHS VALORANT</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" type="image/x-icon" href="images/favicon.ico">
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div id="captcha-modal">
+        <div class="captcha-box">
+            <h2>Verify You Are Human</h2>
+            <p id="captcha-question"></p>
+            <input type="text" id="captcha-input" placeholder="Enter answer">
+            <button onclick="checkCaptcha()">Submit</button>
+            <div id="cookie-modal">
+                <p>This site uses cookies. Accept?</p>
+                <button onclick="acceptCookies()">Accept</button>
+            </div>
+        </div>
+    </div>
+<header>
+    <h1>Valorant Esports Home</h1>
+    <p>Stay updated with the Spanish Fork Dons VALORANT Esports team.</p>
+</header>
+<nav>
+    <ul>
+        <li><a href="index.html" class="active">Home</a></li>
+        <li><a href="bracket.html">Scoreboards</a></li>
+        <li><a href="roster.html">Roster</a></li>
+        <li><a href="form.html">Contact Us</a></li>
+    </ul>
+</nav>
+<main>
+    <h1>Welcome to Valorant Esports</h1>
+    <section>
+        <h2>Upcoming Tournaments</h2>
+        <p>Check out the latest tournament information and match schedules!</p>
+    </section>
+
+    <section id="home-image">
+        <figure style="float: right; margin: 10px;">
+            <img src="images/IMG_1049.JPG" alt="Spanish Fork High School" style="width: 100%; height: auto;">
+            <figcaption>Spanish Fork High School - Dons VALORANT</figcaption>
+        </figure>
+    </section>
+    <section>
+        <h2>Top Achievements</h2>
+        <ol>
+            <li>2nd Place - Nationals 2025</li>
+            <li>1st Place - Fall Region 2025</li>
+            <li>1st Place - Spring Region 2026</li>
+        </ol>
+        <h2>FAQ</h2>
+        <dl>
+            <dt>Who is the best player?</dt>
+                <dd>Darrell, simply because of his game sens, and leadership capabilities whilst able to frag</dd>
+            <dt>How old is the team?</dt>
+                <dd>As of now, the team averages 17-18 years old.</dd>
+            <dt>What league do you compete in?</dt>
+                <dd>We compete in the PlayVS Mountain region mainly.</dd>
+        </dl>
+    </section>
+    <section>
+        <h2>Check Out Our Recent Matches</h2>
+        <p>Watch the highlights from our recent Valorant tournaments below:</p>
+        <div class="video-gallery">
+            <iframe src="https://www.youtube.com/embed/vUPEYuw-JcU?si=_dpdtZ0S4SwJ5EU7" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+            <iframe  src="https://www.youtube.com/embed/r-X2-EZdbOc?si=k3KDCUvWzpd3gzzt" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+        </div>
+        </section>
+<section>
+<script>
+document.addEventListener("DOMContentLoaded", () => {
+    let num1 = Math.floor(Math.random() * 10);
+    let num2 = Math.floor(Math.random() * 10);
+    let correctAnswer = num1 + num2;
+    const captchaModal = document.getElementById("captcha-modal");
+    const captchaQuestion = document.getElementById("captcha-question");
+    if (localStorage.getItem("captchaPassed") === "true") {
+        captchaModal.style.display = "none";
+    } else {
+        captchaQuestion.textContent = `What is ${num1} + ${num2}?`;
+    }
+    window.checkCaptcha = function () {
+        let userAnswer = document.getElementById("captcha-input").value;
+        if (userAnswer == correctAnswer) {
+            captchaModal.style.display = "none";
+            localStorage.setItem("captchaPassed", "true");
+        } else {
+            alert("Wrong answer. Try again.");
+            num1 = Math.floor(Math.random() * 10);
+            num2 = Math.floor(Math.random() * 10);
+            correctAnswer = num1 + num2;
+            captchaQuestion.textContent = `What is ${num1} + ${num2}?`;
+        }
+    };
+    const cookieModal = document.getElementById("cookie-modal");
+    if (localStorage.getItem("cookiesAccepted") === "true") {
+        cookieModal.style.display = "none";
+    }
+    window.acceptCookies = function () {
+        cookieModal.style.display = "none";
+        localStorage.setItem("cookiesAccepted", "true");
+    };
+});
+</script>
+</main>
+<footer>
+    <p>&copy; 2026 SFHS Valorant Esports</p>
+    <ul>
+        <li><a target="_blank" href="mailto:darrell.s717@stu.nebo.edu">Email Us</a></li>
+        <li><a target="_blank" href="tel:801-960-5109">Call Us</a></li>
+    </ul>
+</footer>
+</body>
+</html>

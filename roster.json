@@ -1,0 +1,96 @@
+{
+  "teamName": "Spanish Fork High School Valorant",
+  "season": "2026",
+  "players": [
+    {
+      "name": "Coke",
+      "tag": "Coke#SM0KE",
+      "image": "images/coke.jpg",
+      "tracker": "https://tracker.gg/valorant/profile/riot/Coke%23SM0KE/overview?platform=pc&playlist=competitive&season=ce2783e8-44fc-dd48-3da3-33b5ba6c4a22",
+      "role": "Duelist",
+      "rank": "Immortal 3 (255rr)",
+      "about": "Coakley is one of the funniest players on the team, aswell as he was the first to reach the leaderboards, and helped pave the way for the rest of the team.",
+      "stats": {
+        "kills": 770,
+        "deaths": 763,
+        "assists": 225,
+        "winrate": "62.5%"
+      }
+    },
+    {
+      "name": "Darrell",
+      "tag": "Barrell#SFHS",
+      "image": "images/darrell.jpg",
+      "tracker": "https://tracker.gg/valorant/profile/riot/Barrell%23SFHS/overview?platform=pc&playlist=competitive&season=ce2783e8-44fc-dd48-3da3-33b5ba6c4a22",
+      "role": "Smokes/IGL",
+      "rank": "Immortal 3 (220rr)",
+      "about": "Darrell is a dedicated player to his team, who never waste time making sure the team is prepared and everything runs smoothly; sometimes even gets refered to as the coach of the team.",
+      "stats": {
+        "kills": "1,682",
+        "deaths": "1,712",
+        "assists": 717,
+        "winrate": "52.9%"
+      }
+    },
+    {
+      "name": "Jake",
+      "tag": "Whytzx#1234",
+      "image": "images/jake.jpg",
+      "tracker": "https://tracker.gg/valorant/profile/riot/Coke%23zzz",
+      "role": "Flex/Fill",
+      "rank": "Immortal 3 (204rr)",
+      "about": "Jacob, who used to think the esports team wasn't going to be good, joined the team later than anyone else, however has stepped up in many ways and is now one of the best on the team.",
+      "stats": {
+        "kills": "1,019",
+        "deaths": 832,
+        "assists": 317,
+        "winrate": "66.7%"
+      }
+    },
+    {
+      "name": "Payton",
+      "tag": "Panda#sfhs",
+      "image": "images/payton.jpg",
+      "tracker": "https://tracker.gg/valorant/profile/riot/Panda%23sfhs/overview?platform=pc&playlist=competitive&season=ce2783e8-44fc-dd48-3da3-33b5ba6c4a22",
+      "role": "Sentinel",
+      "rank": "Immortal 2 (100rr)",
+      "about": "Payton is the most dedicated player, always making time to play with anyone and everyone, he's also has spent the most money on the game.",
+      "stats": {
+        "kills": "1,879",
+        "deaths": "1,948",
+        "assists": "625",
+        "winrate": "52.8%"
+      }
+    },
+    {
+      "name": "Yoshi",
+      "tag": "Chong#ALDM",
+      "image": "images/yoshi.jpg",
+      "tracker": "https://tracker.gg/valorant/profile/riot/Chong%23ALDM/overview?platform=pc&playlist=competitive&season=ce2783e8-44fc-dd48-3da3-33b5ba6c4a22",
+      "role": "Initiator",
+      "rank": "Immortal 2 (186rr)",
+      "about": "Yoshi is the athletic player on the team, whose main love is baseball, but uses his skills in video games to help elevate the team and win scholarships to assist his baseball carrer.",
+      "stats": {
+        "kills": 261,
+        "deaths": 276,
+        "assists": 133,
+        "winrate": "75%"
+      }
+    },
+    {
+      "name": "Jack",
+      "tag": "Reshiram#DRAGN",
+      "image": "images/jack.jpg",
+      "tracker": "https://tracker.gg/valorant/profile/riot/Reshiram%23DRAGN/overview?platform=pc&playlist=competitive&season=ce2783e8-44fc-dd48-3da3-33b5ba6c4a22",
+      "role": "Substitute",
+      "rank": "Diamond 1",
+      "about": "Jack is our sub, who would quit his job just to make sure we weren't down a player, always ready for when he's needed, and very understanding of his role.",
+      "stats": {
+        "kills": 1173,
+        "deaths": 1053,
+        "assists": 285,
+        "winrate": "0%"
+      }
+    }
+  ]
+}

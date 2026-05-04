@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="author" content="Darrell Stevenson">
+    <meta name="description" content="Valorant Esports Contact Page">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SFHS VALORANT | Contact</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" type="image/x-icon" href="images/favicon.ico">
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron&display=swap" rel="stylesheet">
+</head>
+<body>
+<header>
+    <h1>Valorant Esports Contact</h1>
+    <p>For scrims, tournaments, or general inquiries.</p>
+</header>
+<nav>
+    <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="bracket.html">Scoreboards</a></li>
+        <li><a href="roster.html">Roster</a></li>
+        <li><a href="form.html" class="active">Contact Us</a></li>
+    </ul>
+</nav>
+<main>
+    <h1>Get in Touch</h1>
+    <p>Fill out the form below and our team will respond when available.</p>
+    <form action="thanks.html" method="GET">
+        <fieldset>
+            <legend>Contact Information</legend>
+            <label for="name">Full Name</label>
+            <input type="text" id="name" name="name" required placeholder="Your name">
+            <label for="email">Email</label>
+            <input type="email" id="email" name="email" required placeholder="you@example.com">
+            <label for="phone">Phone Number</label>
+            <input type="tel" id="phone" name="phone" placeholder="Optional but recommended">
+        </fieldset>
+        <fieldset>
+            <legend>Message</legend>
+            <label for="subject">Subject</label>
+            <select id="subject" name="subject" required>
+                <option value="">Select a reason</option>
+                <option value="scrim">Scrim Request</option>
+                <option value="tournament">Tournament Invite</option>
+                <option value="tryout">Contact Player</option>
+                <option value="other">Other</option>
+            </select>
+            <label for="comment">Message</label>
+            <textarea id="comment" name="comment" rows="5" placeholder="Write your message here..." required></textarea>
+        </fieldset>
+        <fieldset>
+            <legend>Players You Want to Contact</legend>
+            <label><input type="checkbox" name="players" value="barrell" checked> Darrell (Barrell)</label>
+            <label><input type="checkbox" name="players" value="coke" checked> Coke (Coakley)</label> 
+            <label><input type="checkbox" name="players" value="yoshi" checked> Yoshi (Chong)</label>
+            <label><input type="checkbox" name="players" value="whytzx" checked > Jake (Whytzx)</label>
+            <label><input type="checkbox" name="players" value="panda" checked> Payton (Panda)</label>
+            <label><input type="checkbox" name="players" value="jack"> Jack (Reshiram)</label>
+        </fieldset>
+        <fieldset>
+            <legend>Updates</legend>
+            <p>Receive team updates?</p>
+            <label><input type="radio" name="newsletter" value="yes" required> Yes</label>
+            <label><input type="radio" name="newsletter" value="no"> No</label>
+        </fieldset>
+        <input type="submit" value="Send Message">
+    </form>
+</main>
+<footer>
+    <p>&copy; 2026 SFHS Valorant Esports</p>
+    <ul>
+        <li><a target="_blank" href="mailto:darrell.s717@stu.nebo.edu">Email Us</a></li>
+        <li><a target="_blank" href="tel:801-960-5109">Call Us</a></li>
+    </ul>
+</footer>
+</body>
+</html>

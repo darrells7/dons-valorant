@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="author" content="Darrell Stevenson">
+    <meta name="description" content="Valorant Match Scoreboards and Results">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SFHS VALORANT</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" type="image/x-icon" href="images/favicon.ico">
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron&display=swap" rel="stylesheet">
+</head>
+<body>
+<header>
+    <h1>Valorant Esports Roster</h1>
+    <p>Current roster of the Spanish Fork DONS VALORANT Esports team</p>
+</header>
+<nav>
+    <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="bracket.html">Scoreboards</a></li>
+        <li><a href="roster.html" class="active">Roster</a></li>
+        <li><a href="form.html">Contact Us</a></li>
+    </ul>
+</nav>
+<main>
+    <h1>VALORANT 2026 Roster</h1>
+    <br>
+    <h2>Spanish Fork High School</h2>
+    <section id="roster" class="roster-container"></section>
+</main>
+<script>
+fetch("roster.json")
+    .then(response => response.json())
+    .then(data => {
+        const rosterDiv = document.getElementById("roster");
+        data.players.forEach(player => {
+            const card = document.createElement("div");
+            card.classList.add("player-card");
+            card.innerHTML = `
+            <div class="card-header">
+                <img src="${player.image}" alt="${player.name}">
+                <div class="player-text">
+                    <h3>${player.name}</h3>
+                    <p class="player-rank">${player.rank || "Unranked"}</p>
+                    <p class="player-role">${player.role}</p>
+                    <a class="player-tag"
+                    href="${player.tracker}"
+                    target="_blank"
+                    title="Click for Valorant Tracker">
+                        ${player.tag}
+                    </a>
+                </div>
+            </div>       
+            <div class="card-details">
+                <div class="stats">
+                    <p class="stats-title">V26: A2 Stats</p>
+                    <p><strong>Kills:</strong> ${player.stats.kills}</p>
+                    <p><strong>Deaths:</strong> ${player.stats.deaths}</p>
+                    <p><strong>Assists:</strong> ${player.stats.assists}</p>
+                    <p><strong>Winrate:</strong> ${player.stats.winrate}</p>
+                </div>
+                <div class="about">
+                    <p class="about-title">About Player</p>
+                    <p>${player.about || "No bio available."}</p>
+                </div>
+            </div>
+            `;
+            rosterDiv.appendChild(card);
+            const header = card.querySelector(".card-header");
+            const details = card.querySelector(".card-details");
+            header.addEventListener("click", () => {
+                details.classList.toggle("open");
+            });
+        });
+    })
+    .catch(error => console.error("Error loading roster:", error));
+</script>
+<footer>
+    <p>&copy; 2026 SFHS Valorant Esports</p>
+    <ul>
+        <li><a target="_blank" href="mailto:darrell.s717@stu.nebo.edu">Email Us</a></li>
+        <li><a target="_blank" href="tel:801-960-5109">Call Us</a></li>
+    </ul>
+</footer>
+</body>
+</html>

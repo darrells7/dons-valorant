@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="author" content="Darrell Stevenson">
+    <meta name="description" content="Thank You for Contacting Us - Valorant Esports Hub">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="refresh" content="5; url=index.html">
+    <title>SFHS VALORANT</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" type="image/x-icon" href="images/favicon.ico">
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron&display=swap" rel="stylesheet">
+</head>
+<body>
+<header>
+    <h1>Valorant Esports Scoreboards</h1>
+    <p>Thank you for contacting us! Your message has been received.</p>
+</header>
+<nav>
+    <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="bracket.html">Scoreboards</a></li>
+        <li><a href="roster.html">Roster</a></li>
+        <li><a href="form.html">Contact Us</a></li>
+    </ul>
+</nav>
+<main>
+    <div class="thank-you-message">
+        <h1>Thank You for Your Submission!</h1>
+        <p class="redirect-message">We appreciate you getting in touch with us. We will review your message and get back to you as soon as possible.</p>
+        <p class="countdown">You will be redirected to the homepage in <span id="countdown">5</span> seconds.</p>
+    </div>
+</main>
+<footer>
+    <p>&copy; 2026 SFHS Valorant Esports</p>
+    <ul>
+        <li><a href="mailto:darrell.s717@stu.nebo.edu">Email Us</a></li>
+        <li><a href="tel:801-960-5109">Call Us</a></li>
+    </ul>
+</footer>
+<script>
+    let count = 5;
+    const countdownEl = document.querySelector(".countdown");
+    function updateText() {
+        countdownEl.textContent = `You will be redirected to the homepage in ${count} seconds`;
+    }
+    updateText();
+    const timer = setInterval(() => {
+        count--;
+        if (count > 0) {
+            updateText();
+        } else {
+            countdownEl.textContent = "Redirecting...";
+            clearInterval(timer);
+
+            setTimeout(() => {
+                window.location.href = "index.html";
+            }, 1000);
+        }
+    }, 1000);
+</script>
+</body>
+</html>
